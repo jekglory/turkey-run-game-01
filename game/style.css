@@ -1,0 +1,64 @@
+/* Giblet's Great Escape — page styles. Warm autumn paper, one column. */
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #2b1a0c;
+  color: #fff3e0;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+main {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 18px 20px 32px;
+}
+
+h1 {
+  margin: 0 0 4px;
+  font-size: 34px;
+  color: #f2c14e;
+  letter-spacing: 0.5px;
+}
+
+.tagline {
+  margin: 0 0 14px;
+  font-style: italic;
+  font-size: 17px;
+  color: #ffd9a0;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 3px solid #f2c14e;
+  border-radius: 10px;
+  background: #ffeecf;
+  cursor: pointer;
+}
+
+.help {
+  margin-top: 14px;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.help p { margin: 4px 0; }
+
+.help strong { color: #f2c14e; }
+
+.fine {
+  font-size: 13px;
+  color: #c9a06a;
+}
+
+#selftest {
+  margin-top: 16px;
+  padding: 12px;
+  background: #1d1d1d;
+  color: #8be28b;
+  font: 14px monospace;
+  white-space: pre-wrap;
+}
